@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="cutie_timer_linux">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/programs/cutie_timer/cutie_timer_linux.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

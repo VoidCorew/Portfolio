@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="flashcards">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/programs/flashcards/zapcards_linux.zip!/" />
+      <root url="jar://$PROJECT_DIR$/programs/flashcards/zapcards_windows.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

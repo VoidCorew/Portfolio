@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="notes_app_windows">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/programs/notes_app/notes_app_windows.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

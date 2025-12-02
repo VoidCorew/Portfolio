@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="task_scheduler">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/programs/task_scheduler/task_scheduler_linux.zip!/" />
+      <root url="jar://$PROJECT_DIR$/programs/task_scheduler/task_scheduler_windows.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

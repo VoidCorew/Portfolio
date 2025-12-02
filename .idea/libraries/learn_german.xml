@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="learn_german">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/programs/learn_german/learn_german_windows.zip!/" />
+      <root url="jar://$PROJECT_DIR$/programs/learn_german/learn_german_linux.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
